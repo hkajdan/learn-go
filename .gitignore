@@ -1,0 +1,43 @@
+# Go specific ignore patterns
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Build outputs
+/bin/
+/out/
+
+# Dependency directories
+vendor/
+godeps/
+
+# Environment files
+.env
+.env.local
+
+# IDE/Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Go module files
+go.sum
+
+# Temporary files
+*.tmp
+*.bak
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Fish shell history
+.fish_history
+
+# LazyVim cache
+.nvim_cache/
