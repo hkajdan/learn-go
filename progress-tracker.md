@@ -6,7 +6,7 @@
 
 - [x] Exercise 00: Basic syntax reference ✅
 - [x] Exercise 01: Personal Information Program ✅
-- [ ] Exercise 02: Control flow practice
+- [x] Exercise 02: Simple Calculator ✅
 
 ### Lesson 2: Data Structures
 
@@ -104,7 +104,7 @@
 ## Completion Summary
 
 **Total Lessons**: 12/12 (8%)
-**Total Exercises**: 36/36 (6%)
+**Total Exercises**: 36/36 (17%)
 **Total Projects**: 3/3 (0%)
 
 ## Notes
@@ -115,6 +115,15 @@
 - Implemented function with multiple return values
 - Handled edge cases including negative ages
 - Used both if/else and switch statements as required
+
+**2024-07-22**: Completed Lesson 1 Exercise 02 - Simple Calculator
+- Implemented complete calculator with +, -, x, / operations
+- Used function decomposition with multiple return values
+- Added comprehensive input validation
+- Handled division by zero gracefully
+- Used slices package for operation validation
+- Created clean, modular code structure
+- Added formatted output for professional presentation
 
 [Add any personal notes, challenges faced, or insights gained during your
 learning journey]
